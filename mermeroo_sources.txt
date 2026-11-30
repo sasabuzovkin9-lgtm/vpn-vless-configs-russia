@@ -21,6 +21,7 @@ http://subxfxssr.xfxvpn.me/api/v1/client/subscribe?token=f7dd7772a6a2d2879f1d27e
 http://weoknow.com/data/dayupdate/1/z1.txt
 https://0xerfan.github.io/v2ray/
 https://1321078938-11mmjf3qkb-hk.scf.tencentcs.com/api/v1/client/subscribe?token=cb1270a6aa0980c4de79b49aad8098f7
+https://18.221.183.79:2096/hrrglrzl4vf706vy/lcw31cjkmofb90b7
 https://1st.sub-airport.com/api/v1/client/subscribe?token=5ef4ec7751819025fcba66de831dd380
 https://9527521.xyz/config/lxB7k130djsSomFT
 https://9527521.xyz/pubconfig/YCw0l6R3PoDbGFq5
