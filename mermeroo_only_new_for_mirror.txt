@@ -1,5 +1,6 @@
 http://172.245.30.41/clash.yaml
 http://weoknow.com/data/dayupdate/1/z1.txt
+https://735754647.github.io/Free-Nodes/v2ray-raw.txt
 https://a.nodeshare.xyz/uploads/{YYYY}/{M}/{YYYY}{MM}{DD}.txt
 https://anaer.github.io/Sub/clash.yaml
 https://bitbucket.org/huwo1/proxy_nodes/raw/f31ca9ec67b84071515729ff45b011b6b09c10f2/clash.yaml
@@ -289,6 +290,7 @@ https://raw.githubusercontent.com/NoviceLive/unish/main/dat/arch.txt
 https://raw.githubusercontent.com/Opnwall/Mihomo-for-OPNsense/main/mosdns/domains/gfw.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
 https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub
+https://raw.githubusercontent.com/PlanAslii/vira-v2ray-configs/refs/heads/main/all.txt
 https://raw.githubusercontent.com/Q3dlaXpoaQ/V2rayN_Clash_Node_Getter/refs/heads/main/APIs/sc0.yaml
 https://raw.githubusercontent.com/Q3dlaXpoaQ/V2rayN_Clash_Node_Getter/refs/heads/main/APIs/sc1.yaml
 https://raw.githubusercontent.com/Q3dlaXpoaQ/V2rayN_Clash_Node_Getter/refs/heads/main/APIs/sc2.yaml
@@ -322,6 +324,11 @@ https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub9.txt
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/trojan.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vless.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vmess.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
 https://raw.githubusercontent.com/Strongmiao168/v2ray/main/1203
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hy2
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hysteria
@@ -334,6 +341,7 @@ https://raw.githubusercontent.com/ToyoDAdoubi/doubi/main/other/pac.txt
 https://raw.githubusercontent.com/UnsignedInt8/LightSwordX/main/LightSwordX/black.txt
 https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/main/V2RAY_SUB.txt
 https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/shadowsocks.txt
+https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/trojan.txt
 https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt
 https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vmess.txt
 https://raw.githubusercontent.com/Varsett/Quas/main/menueng.txt
