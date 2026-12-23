@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T05:02:44.344200",
+  "timestamp": "2026-12-23T13:18:17.109320",
   "github_mirror_clean": {
-    "vless": 50
+    "vless": 49
   },
   "ru_sni_filtered": {
     "vless": 0
   },
   "totals": {
-    "clean": 50,
+    "clean": 49,
     "ru_sni": 0,
     "filter_rate": 0.0
   },
